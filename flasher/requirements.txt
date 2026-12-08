@@ -1,0 +1,9 @@
+# Python 3.12 (64-bit). Versions match the Oct 28 2026 test build.
+esptool==4.12.0
+pyserial==3.5
+opencv-python-headless==4.14.0.94
+numpy==2.5.4
+pygrabber==0.2
+comtypes==1.4.17
+pillow
+pyinstaller

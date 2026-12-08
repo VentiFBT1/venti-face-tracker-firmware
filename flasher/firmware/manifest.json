@@ -1,0 +1,11 @@
+{
+  "chip": "esp32s3",
+  "profile": "Venti Babble ESP32-S3 N4R2 / OV3660",
+  "flash_offset": "0x0",
+  "baud": 115200,
+  "filename": "venti-face-esp32s3-n4r2.bin",
+  "sha256": "7bfa7654aae5a98eeb4b3602baa84b1168ba5095fe433afd1a42229805247bcd",
+  "version": "test G (fe4aab4-dirty, 60 fps, latest frame, Oct 28 2026)",
+  "source": "venti-n4r2-test-G-original-defaults-60fps-latest-frame.bin, renamed; original bytes preserved",
+  "hardware_validation": "Test build; flash/configuration/preview sequence requires hardware validation"
+}

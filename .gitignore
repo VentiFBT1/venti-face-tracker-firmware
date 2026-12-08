@@ -1,3 +1,8 @@
 work/
 upstream.zip
 out/
+flasher/.venv/
+flasher/build/
+flasher/dist/
+flasher/firmware/*.bin
+__pycache__/
